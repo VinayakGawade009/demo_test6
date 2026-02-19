@@ -1,6 +1,5 @@
 """Tests for validator module"""
 
-import pytest
 from src.validator import validate_email, validate_positive, validate_range, format_number
 
 def test_validate_email():
