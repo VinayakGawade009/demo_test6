@@ -1,6 +1,5 @@
 """Tests for utils module"""
 
-import pytest
 from src.utils import greet, reverse_string, count_words, is_palindrome
 
 def test_greet():
@@ -14,7 +13,7 @@ def test_reverse_string():
 def test_count_words():
     assert count_words("hello world") == 2
     assert count_words("one") == 1
-    assert count_words("") == 1
+    assert count_words("") == 0
 
 def test_is_palindrome():
     assert is_palindrome("racecar") == True
